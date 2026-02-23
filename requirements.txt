@@ -1,0 +1,11 @@
+numpy
+Django
+PyMySQL
+opencv-python
+opencv-contrib-python
+matplotlib
+Pillow
+imutils
+pytesseract
+scikit-learn
+
